@@ -1,0 +1,24 @@
+.items{
+    width: 600px;
+    margin: auto;
+    border: 1px solid rgb(241,236,236);
+    border-radius: 6px;
+
+}
+.title{
+    display: flex;
+    justify-content: space-between;
+    align-items: centre;
+    padding: 10px 20px;
+    background: rgb(245,241,241);
+}
+.title h3{
+    font-size: 20px;
+    margin: 0;
+}
+.title span{
+    font-size: 25px;
+}
+.answer{
+    padding: 10px 20px;
+}
